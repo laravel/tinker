@@ -1,6 +1,6 @@
 # Release Notes
 
-## [Unreleased](https://github.com/laravel/tinker/compare/v3.1.0...3.x)
+## [Unreleased](https://github.com/laravel/tinker/compare/v3.2.0...3.x)
 
 ## [v2.11.1](https://github.com/laravel/tinker/compare/v2.11.0...v2.11.1) - 2026-02-06
 
@@ -160,6 +160,14 @@
 ## v1.0.0 (2016-12-30)
 
 Initial commit.
+
+## [v3.2.0](https://github.com/laravel/tinker/compare/v3.1.0...v3.2.0) - 2026-11-11
+
+### What's Changed
+
+* Dependency floor bump by [@pushpak1300](https://github.com/pushpak1300) in https://github.com/laravel/tinker/pull/218
+
+**Full Changelog**: https://github.com/laravel/tinker/compare/v3.1.0...v3.2.0
 
 ## [v3.1.0](https://github.com/laravel/tinker/compare/v3.0.2...v3.1.0) - 2026-10-16
 
